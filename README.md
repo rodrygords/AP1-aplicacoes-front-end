@@ -83,7 +83,7 @@ Basta abrir o arquivo `index.html` diretamente no navegador — não é necessá
 ## 🌍 Deploy
 
 Projeto disponível via **GitHub Pages**:  
-🔗 `https://<seu-usuario>.github.io/<nome-do-repositorio>`
+🔗 `https://github.com/rodrygords/AP1-aplicacoes-front-end`
 
 ---
 
